@@ -1,0 +1,6 @@
+[package]
+name = "c_print_all_paths_i"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

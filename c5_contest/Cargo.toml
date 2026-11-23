@@ -1,0 +1,14 @@
+# Contest V (starter code from the provided gist)
+# https://gist.github.com/DhruvPasricha/2e341a970246b18adf400e0ba3f274f7
+# https://codeforces.com/group/DNruwPkRNA/contest/734931
+
+[workspace]
+resolver = "2"
+members = [
+    "a_zig_zag_array",
+    "b_count_zeroes",
+    "c_tommy_and_dogs",
+    "d_magical_digit",
+    "e_dice_combinations",
+    "f_unique_expression_values",
+]

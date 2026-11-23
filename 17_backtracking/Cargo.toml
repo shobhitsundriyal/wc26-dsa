@@ -1,0 +1,18 @@
+# Contest: Backtracking (Winter Camp)
+# https://codeforces.com/group/DNruwPkRNA/contest/733753
+
+[workspace]
+resolver = "2"
+members = [
+    "a_climb_stairs_i",
+    "b_climb_stairs_ii",
+    "c_print_all_paths_i",
+    "d_print_all_paths_ii",
+    "e_print_all_subsequences",
+    "f_subsequences_with_sum_k",
+    "g_generate_parentheses",
+    "h_keypad_combinations",
+    "i_combination_sum",
+    "j_all_encodings",
+    "k_permutations",
+]

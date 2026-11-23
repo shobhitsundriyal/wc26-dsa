@@ -1,0 +1,6 @@
+[package]
+name = "j_all_encodings"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

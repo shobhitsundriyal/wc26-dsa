@@ -15,4 +15,7 @@ members = [
     "i_combination_sum",
     "j_all_encodings",
     "k_permutations",
+    "l_rat_in_a_maze",
+    "m_n_queens",
+    "n_sudoku_solver",
 ]

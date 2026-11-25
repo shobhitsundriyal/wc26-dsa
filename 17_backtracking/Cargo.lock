@@ -45,3 +45,15 @@ version = "0.1.0"
 [[package]]
 name = "k_permutations"
 version = "0.1.0"
+
+[[package]]
+name = "l_rat_in_a_maze"
+version = "0.1.0"
+
+[[package]]
+name = "m_n_queens"
+version = "0.1.0"
+
+[[package]]
+name = "n_sudoku_solver"
+version = "0.1.0"

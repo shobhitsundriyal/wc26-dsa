@@ -5,7 +5,7 @@
 //   Line 1: n (1 <= n <= 1e6)
 //   Line 2: n integers a1 .. an (0 <= ai <= 1e9)
 
-use std::io::{self, BufRead};
+use std::{io::{self, BufRead}, process::exit};
 
 fn rob(pos: usize, arr: &Vec<i64>, n: usize, dp_arr: &mut Vec<i64>) -> i64 {
     // println!("{:?}", dp_arr);
@@ -43,7 +43,10 @@ fn main() {
                 .map(|t| t.parse::<i64>().unwrap()),
         );
     }
-
+    if n == 1 {
+        println!("{}", a[0]);
+        exit(0)
+    }
     let mut dp_arr = vec![-1;n];
     let a1 = rob(0, &a[0..n-1].to_vec(), n-2, &mut dp_arr);// 0 - n-2, remove last element
     dp_arr = vec![-1;n];

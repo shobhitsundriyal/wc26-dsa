@@ -1,0 +1,6 @@
+[package]
+name = "g_frog_jump_i"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

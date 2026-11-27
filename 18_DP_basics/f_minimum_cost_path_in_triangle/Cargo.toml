@@ -1,0 +1,6 @@
+[package]
+name = "f_minimum_cost_path_in_triangle"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

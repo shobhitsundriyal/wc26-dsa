@@ -1,0 +1,17 @@
+# Contest: Dynamic Programming (Basics) (Winter Camp)
+# https://codeforces.com/group/DNruwPkRNA/contest/735711
+
+[workspace]
+resolver = "2"
+members = [
+    "a_nth_fibonacci",
+    "b_nth_tribonacci",
+    "c_count_ways_to_climb_stairs",
+    "d_min_cost_to_climb_stairs",
+    "e_minimum_cost_path_in_grid",
+    "f_minimum_cost_path_in_triangle",
+    "g_frog_jump_i",
+    "h_frog_jump_ii",
+    "i_house_robber_ii",
+    "n_house_robber_i",
+]

@@ -1,0 +1,6 @@
+[package]
+name = "e_minimum_cost_path_in_grid"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

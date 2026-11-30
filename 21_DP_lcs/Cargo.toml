@@ -1,0 +1,10 @@
+# Contest: Dynamic Programming (LCS) (Winter Camp)
+# https://codeforces.com/group/DNruwPkRNA/contest/736084
+
+[workspace]
+resolver = "2"
+members = [
+    "a_is_subsequence",
+    "b_longest_common_subsequence",
+    "c_lcs_of_three_strings",
+]

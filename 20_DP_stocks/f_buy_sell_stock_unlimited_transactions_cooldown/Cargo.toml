@@ -1,0 +1,6 @@
+[package]
+name = "f_buy_sell_stock_unlimited_transactions_cooldown"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

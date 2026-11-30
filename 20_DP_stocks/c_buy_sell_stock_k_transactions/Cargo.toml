@@ -1,0 +1,6 @@
+[package]
+name = "c_buy_sell_stock_k_transactions"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

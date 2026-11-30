@@ -1,0 +1,18 @@
+# Contest: Dynamic Programming (Knapsack) (Winter Camp)
+# https://codeforces.com/group/DNruwPkRNA/contest/736079
+
+[workspace]
+resolver = "2"
+members = [
+    "a_01_knapsack",
+    "b_check_subset_sum",
+    "c_partition_into_equal_sum",
+    "d_count_subset_sum",
+    "e_count_subsets_with_given_difference",
+    "f_minimum_sum_partition",
+    "g_target_sum",
+    "h_unbounded_knapsack",
+    "i_coin_combinations",
+    "j_coin_change",
+    "k_rod_cutting",
+]

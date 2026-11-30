@@ -1,0 +1,6 @@
+[package]
+name = "e_buy_sell_stock_unlimited_transactions_fee"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

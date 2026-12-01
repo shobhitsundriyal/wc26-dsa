@@ -7,6 +7,29 @@
 
 use std::io::{self, BufRead};
 
+fn stocks(i: usize, n:usize, a: &Vec<i64>, transaction: usize, dp_arr: &mut Vec<Vec<i64>>) -> i64 {
+    if i>=n {
+        return 0;
+    }
+
+    if dp_arr[i][transaction] != -1{
+        return dp_arr[i][transaction];
+    }
+
+    // do nothing
+    let a1 = stocks(i+1, n, a, transaction, dp_arr);
+    
+    // do transaction
+    let a2: i64 = if transaction == 0 {//buy
+        stocks(i+1, n, a, 1, dp_arr) - a[i]
+    } else {
+        stocks(i+2, n, a, 0, dp_arr) + a[i]
+    };
+    
+    dp_arr[i][transaction] = a1.max(a2);
+    dp_arr[i][transaction]
+}
+
 fn main() {
     let stdin = io::stdin();
     let mut lines = stdin.lock().lines();
@@ -16,16 +39,16 @@ fn main() {
     let n: usize = first.trim().parse().unwrap();
 
     // Line 2 (and any following lines, in case it wraps): the n prices.
-    let mut a: Vec<u64> = Vec::with_capacity(n);
+    let mut a: Vec<i64> = Vec::with_capacity(n);
     while a.len() < n {
         let line = lines.next().expect("not enough prices").unwrap();
         a.extend(
             line.split_whitespace()
-                .map(|t| t.parse::<u64>().unwrap()),
+                .map(|t| t.parse::<i64>().unwrap()),
         );
     }
 
-    let _ = &a;
-
-    // TODO: solve
+    let mut  dp_arr = vec![vec![-1;2];n];
+    let ans = stocks(0, n, &a, 0, &mut dp_arr);
+    println!("{ans}");
 }

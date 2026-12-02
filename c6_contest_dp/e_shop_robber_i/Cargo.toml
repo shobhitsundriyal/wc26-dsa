@@ -1,0 +1,6 @@
+[package]
+name = "e_shop_robber_i"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

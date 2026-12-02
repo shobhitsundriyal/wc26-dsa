@@ -1,0 +1,6 @@
+[package]
+name = "i_minimum_insertions_to_make_a_string_palindrome"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

@@ -1,0 +1,6 @@
+[package]
+name = "g_shortest_common_supersequence_length"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

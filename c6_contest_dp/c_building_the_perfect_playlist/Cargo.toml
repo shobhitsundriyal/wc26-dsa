@@ -1,0 +1,6 @@
+[package]
+name = "c_building_the_perfect_playlist"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

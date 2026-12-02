@@ -7,4 +7,10 @@ members = [
     "a_is_subsequence",
     "b_longest_common_subsequence",
     "c_lcs_of_three_strings",
+    "d_edit_distance",
+    "e_minimum_steps_to_make_two_strings_equal",
+    "f_distinct_subsequences",
+    "g_shortest_common_supersequence_length",
+    "h_longest_palindromic_subsequence",
+    "i_minimum_insertions_to_make_a_string_palindrome",
 ]

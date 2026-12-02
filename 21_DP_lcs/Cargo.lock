@@ -13,3 +13,27 @@ version = "0.1.0"
 [[package]]
 name = "c_lcs_of_three_strings"
 version = "0.1.0"
+
+[[package]]
+name = "d_edit_distance"
+version = "0.1.0"
+
+[[package]]
+name = "e_minimum_steps_to_make_two_strings_equal"
+version = "0.1.0"
+
+[[package]]
+name = "f_distinct_subsequences"
+version = "0.1.0"
+
+[[package]]
+name = "g_shortest_common_supersequence_length"
+version = "0.1.0"
+
+[[package]]
+name = "h_longest_palindromic_subsequence"
+version = "0.1.0"
+
+[[package]]
+name = "i_minimum_insertions_to_make_a_string_palindrome"
+version = "0.1.0"

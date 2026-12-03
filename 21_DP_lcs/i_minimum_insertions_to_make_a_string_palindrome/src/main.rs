@@ -7,6 +7,32 @@
 
 use std::io::{self, BufRead};
 
+fn lps(i: usize, j: usize, s: &[u8], dp_arr: &mut Vec<Vec<i64>>) -> i64 {
+    if i >= j {
+        return 0;
+    }
+
+    if dp_arr[i][j] != -1 {
+        return dp_arr[i][j];
+    }
+
+    //charecters match
+    let mut ans =0;
+    if s[i] == s[j] {
+        ans = lps(i+1, j-1, s, dp_arr);
+    } else {
+        // chars dont match 
+        let a1 = 1 + lps(i+1, j, s, dp_arr); // insert at end
+        let a2 = 1 + lps(i, j-1, s, dp_arr); // insert at front
+        ans = a1.max(a2);
+    }
+
+
+    dp_arr[i][j] = ans;
+    dp_arr[i][j]
+    
+}
+
 fn main() {
     let stdin = io::stdin();
     let mut lines = stdin.lock().lines();
@@ -19,7 +45,7 @@ fn main() {
         .trim()
         .to_string();
 
-    let _ = &s;
-
-    // TODO: solve
+    let mut dp_arr = vec![vec![-1; s.len()]; s.len()];
+    let ans = lps(0, s.len()-1, s.as_bytes(), &mut dp_arr);
+    println!("{ans}");
 }

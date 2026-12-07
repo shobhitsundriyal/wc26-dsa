@@ -24,7 +24,7 @@ fn lps(i: usize, j: usize, s: &[u8], dp_arr: &mut Vec<Vec<i64>>) -> i64 {
         // chars dont match 
         let a1 = 1 + lps(i+1, j, s, dp_arr); // insert at end
         let a2 = 1 + lps(i, j-1, s, dp_arr); // insert at front
-        ans = a1.max(a2);
+        ans = a1.min(a2);
     }
 
 

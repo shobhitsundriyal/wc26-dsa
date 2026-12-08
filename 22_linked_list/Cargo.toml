@@ -1,0 +1,18 @@
+# Contest: Linked List (Winter Camp)
+# https://codeforces.com/group/DNruwPkRNA/contest/739812
+
+[workspace]
+resolver = "2"
+members = [
+    "a_print_linked_list_elements",
+    "b_find_length_of_linked_list",
+    "c_count_occurrences_in_linked_list",
+    "d_find_minimum_in_linked_list",
+    "e_find_kth_node_in_linked_list",
+    "f_kth_node_from_end",
+    "g_middle_node_of_a_linked_list",
+    "h_intersection_of_two_linked_lists",
+    "i_delete_node_in_a_linked_list",
+    "j_delete_the_middle_node_of_a_linked_list",
+    "k_design_linked_list",
+]

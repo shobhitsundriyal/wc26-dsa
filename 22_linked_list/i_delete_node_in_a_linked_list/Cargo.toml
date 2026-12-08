@@ -1,0 +1,6 @@
+[package]
+name = "i_delete_node_in_a_linked_list"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

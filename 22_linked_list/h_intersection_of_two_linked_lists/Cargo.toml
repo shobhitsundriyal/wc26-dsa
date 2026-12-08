@@ -1,0 +1,6 @@
+[package]
+name = "h_intersection_of_two_linked_lists"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

@@ -1,0 +1,6 @@
+[package]
+name = "a_implement_stack_using_linked_list"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

@@ -1,0 +1,30 @@
+# Contest: Stack and Queue (Winter Camp)
+# https://codeforces.com/group/DNruwPkRNA/contest/741273
+
+[workspace]
+resolver = "2"
+members = [
+    "a_implement_stack_using_linked_list",
+    "b_balanced_parentheses",
+    "c_closing_bracket_index",
+    "d_maximum_nesting_depth",
+    "e_min_stack",
+    "f_double_trouble",
+    "g_k_trouble",
+    "h_next_greater_element_right",
+    "i_next_greater_element_left",
+    "j_next_smaller_elements_index",
+    "k_daily_temperature",
+    "l_plant_growth",
+    "m_stock_span",
+    "n_next_greater_on_a_circle",
+    "o_who_can_you_see",
+    "p_largest_rectangle_in_histogram",
+    "q_maximal_rectangle",
+    "r_sum_of_subarray_minimums",
+    "s_implement_queue_using_linked_list",
+    "t_cards",
+    "u_1_2_sequence",
+    "v_valid_numbers",
+    "w_implement_queue_using_two_stacks",
+]

@@ -34,7 +34,7 @@ fn build_list(values: &[i64]) -> Option<Box<Node>> {
     let mut tail = &mut head;
 
     for &value in values {
-        let node = Box::new(Node { value, next: None });
+        let node = Box::new(Node { value, next: None }); 
         *tail = Some(node); // attach the new node
         // Move `tail` to the new node's `next` field for the next iteration.
         tail = &mut tail.as_mut().unwrap().next;

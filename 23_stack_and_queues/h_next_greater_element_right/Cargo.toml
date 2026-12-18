@@ -1,0 +1,6 @@
+[package]
+name = "h_next_greater_element_right"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

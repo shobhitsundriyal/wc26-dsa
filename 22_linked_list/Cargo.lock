@@ -45,3 +45,51 @@ version = "0.1.0"
 [[package]]
 name = "k_design_linked_list"
 version = "0.1.0"
+
+[[package]]
+name = "l_reverse_linked_list"
+version = "0.1.0"
+
+[[package]]
+name = "m_reverse_sub_list"
+version = "0.1.0"
+
+[[package]]
+name = "n_reverse_nodes_in_k_group"
+version = "0.1.0"
+
+[[package]]
+name = "o_detect_cycle"
+version = "0.1.0"
+
+[[package]]
+name = "p_starting_point_in_a_cycle"
+version = "0.1.0"
+
+[[package]]
+name = "q_length_of_cycle"
+version = "0.1.0"
+
+[[package]]
+name = "r_partition_list"
+version = "0.1.0"
+
+[[package]]
+name = "s_remove_duplicates_from_sorted_list"
+version = "0.1.0"
+
+[[package]]
+name = "t_merge_two_sorted_lists"
+version = "0.1.0"
+
+[[package]]
+name = "u_palindrome_linked_list"
+version = "0.1.0"
+
+[[package]]
+name = "v_reorder_list"
+version = "0.1.0"
+
+[[package]]
+name = "w_copy_list_with_random_pointer"
+version = "0.1.0"

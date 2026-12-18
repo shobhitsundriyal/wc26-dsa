@@ -1,0 +1,6 @@
+[package]
+name = "u_1_2_sequence"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

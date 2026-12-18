@@ -1,0 +1,14 @@
+# Contest VII - Codeforces
+# https://codeforces.com/group/DNruwPkRNA/contest/740939
+
+[workspace]
+resolver = "2"
+members = [
+    "a_reverse_prefix",
+    "b_remove_sublist",
+    "c_good_cyclic_nodes",
+    "d_kth_node_from_the_middle",
+    "e_partition_list",
+    "f_sherlock_and_homeless",
+    "g_dream_and_11",
+]

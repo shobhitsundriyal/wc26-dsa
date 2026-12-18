@@ -1,0 +1,6 @@
+[package]
+name = "n_next_greater_on_a_circle"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
